@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>net.freesynergy.model</id>
+  <name>fs-module-model</name>
+  <summary>3D models as stored objects</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT OR Apache-2.0</project_license>
+  <description>
+    <p>A 3D model is a media object whose content is a glTF binary, with a creator and labels.</p>
+    <p>Offers: the kinds of its sheet, served by the object host.</p>
+    <p>Needs: the object host (fs-module-host) and the settings module.</p>
+  </description>
+  <releases>
+    <release version="0.1.0"/>
+  </releases>
+</component>
