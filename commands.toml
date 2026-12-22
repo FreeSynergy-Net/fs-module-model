@@ -1,0 +1,31 @@
+# Source of the Model module's catalog (`fs-blueprint commands`): the kind Model as DATA on the object layer (CUT-object-layer D5, as the sound module).
+# Model extends MediaObject (schema.org MediaObject; the media kit of fs-kernel-types): a 3D model IS a media object whose `content` is a glTF
+# binary (`model/gltf-binary`), served by the host as ONE content reference, never a field of this module. Name, description, licence, language
+# and the media fields come from the released parents (CreativeWork, MediaObject); this sheet declares only the difference: creator and labels.
+# The licence of a model stays in the parent `licence`; a missing licence is recorded as none, never an open default.
+# NOT in this module (later kinds and other repos): Character and the facet `rigged@1` (second slice), the engine and its model gate
+# (fs-lib-scene-bevy, C8), the makers (fs-module-maker), the standard moves (fs-data-moves), galleries.
+module = "model"
+contract = "model"
+contract_version = "0.1.0"
+scope = "own-contract"
+form_source_level = 2
+provides = ["models"]
+commands = []
+requires = [{ "module" = "person", "required" = true, "at_least" = "0.6.3" }]
+
+[[kinds]]
+kind = "models"
+object = "Model"
+names = "name"
+label = "model.model"
+extends = ["MediaObject"]
+sets = [{ "set" = "records", "version" = 1 }, { "set" = "records.trash", "version" = 1 }, { "set" = "records.versions", "version" = 1 }]
+# delete of a model is the person's act and needs the revision the person saw (tighten-only)
+words = [
+  { word = "delete", human_only = true, expect = "required", ask = "model.ask.delete" },
+]
+field = [
+  { name = "creator", basic = "reference", target = "Actor", label = "model.creator" },
+  { name = "labels", basic = "text", multiple = true, label = "model.labels" },
+]

@@ -1,0 +1,5 @@
+# Words of the model module (Unicode MessageFormat 2). One entry per label of the Model kind sheet (commands.toml). German file: card (Haiku translation).
+model.ask.delete = Delete this model? It goes to the trash.
+model.creator = Creator
+model.labels = Labels
+model.model = 3D model
