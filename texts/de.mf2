@@ -1,0 +1,5 @@
+# Wörter des Modell-Moduls (Unicode MessageFormat 2). Ein Eintrag je Label des Kinds Model (commands.toml). Englische Datei: en.mf2.
+model.ask.delete = Dieses Modell löschen? Es kommt in den Papierkorb.
+model.creator = Urheber
+model.labels = Stichwörter
+model.model = 3D-Modell

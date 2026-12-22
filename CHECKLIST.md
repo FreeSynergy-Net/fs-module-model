@@ -19,4 +19,4 @@ Prepared with the help of an AI assistant (Claude).
 - [ ] VRM 1.0 avatars (user YES 23.12., Advisor4): an imported VRM becomes a `Character` (Model + `rigged@1` + repertoire) through the SAME `Rigger` object as the glTF and the maker path (the Rigger is part of `fs-lib-maker`), never a second rigging code; the creator's licence and terms fields are KEPT and SHOWN, never blocked (avatar-kit rule); import goes ONLY through C8's runner model gate in split mode (VRM adds `VRMC_vrm`/`VRMC_springBone` to the USED allow-list); lead for the maker slices M1-M5 is C15 (fs-lib-maker with MakeModel + FigureGenerator + Rigger, fs-lib-maker-symbios, fs-module-3d-figure, Character + fs-data-moves, fs-lib-maker-human)
 - [ ] `labels` uses the basic `keywords` (Advisor4 card)
 - [ ] The allowed content media types of a Model (`model/gltf-binary`) as data on the sheet (Advisor4 card)
-- [ ] German texts (`texts/de.mf2`, Haiku translation) (Advisor4 card)
+- [x] (22.12.2026, `texts/de.mf2`, local branch c15/model-de) German texts (`texts/de.mf2`, Haiku translation) (Advisor4 card)
